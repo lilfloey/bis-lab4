@@ -1,2 +1,3 @@
 #!/bin/sh
-python3 main.py "$@"
+SCRIPT_DIR="$(dirname "$0")"
+exec python3 "$SCRIPT_DIR/main.py" "$@"
